@@ -1,0 +1,31 @@
+title: "xvideoの動画をiPhoneに保存する方法[Yoruno Browser]"
+
+default_speaker: { id: 3, speed: 1.1 }
+# BGM randomly selected by python
+# 各ファイルは src_bgmやsrc_se/src_videoに置くので、ファイル名だけで指定できる
+scenes:
+  - content: "thisvideohasbeendeleted.png"
+    overlay: "concentrationLine.mp4"
+    voice:
+      text: "削除からおかずを守りましょう"
+    se: "fanfare.mp3"
+
+  - content: "DLbtnPush.mp4"
+    voice:
+      text: "YorunoBrowserの右下のボタンを押すと"
+      speaker: 1
+      speed: 1.1
+    text_overlay: "ボタン押す"     
+
+  - content: "saveComplete.mp4"
+    text_overlay: "保存完了"   
+    se: "tada.mp3" 
+
+  - content: "contentviewer01.mp4"
+    voice:
+      text: "ヨルノブラウザ、無料でアイフォーン"
+      speaker: 3
+      pitch: -0.1
+      speed: 0.95
+    text_overlay: "再生もできるのだ"
+    se: "ikisugi.mp3"
